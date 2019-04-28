@@ -20,7 +20,7 @@ dev_dependencies:
 3. Открываем терминал в папке проекта, либо используем встроенный в Android Studio. Запускаем демона-генератора:
 `flutter packages pub run build_runner watch`
 
-4. Для удобства создания built_value-моделей, можете использовать Live Template для Android Studio:
+4. Live Template для Android Studio (у меня `builtval`):
 ```
 abstract class $CLASS_NAME$ implements Built<$CLASS_NAME$, $CLASS_NAME$Builder> {
   $CLASS_NAME$._();
